@@ -4,6 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>2027 Toyota Grand Highlander Availability — McGrath Toyota of Iowa City</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
   :root{
     --red:#EB0A1E;
@@ -14,7 +17,7 @@
     --soft:#f6f6f6;
   }
   *{margin:0;padding:0;box-sizing:border-box;}
-  body{font-family:Arial, Helvetica, sans-serif;color:var(--ink);background:var(--bg);line-height:1.45;}
+  body{font-family:"ToyotaType","Toyota Type","Nunito Sans",Arial,Helvetica,sans-serif;color:var(--ink);background:var(--bg);line-height:1.45;}
   .page{max-width:820px;margin:0 auto;padding:28px 22px 40px;}
 
   header{border-bottom:4px solid var(--red);padding-bottom:14px;margin-bottom:6px;display:flex;flex-direction:row-reverse;align-items:flex-start;gap:16px;}
@@ -76,6 +79,17 @@
   .u-stock{font-size:12px;color:var(--gray);margin-top:2px;}
   .u-vin{font-size:10.5px;color:var(--gray);margin-top:2px;font-family:'Courier New',Courier,monospace;letter-spacing:0.3px;}
 
+  .contact{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin-top:14px;padding:12px 14px;background:#e8f0fe;border-left:4px solid #2a6df4;}
+  .c-name{font-size:16px;font-weight:bold;flex:1;min-width:180px;}
+  .c-name span{display:block;font-size:12px;font-weight:normal;color:var(--gray);margin-top:2px;}
+  .c-btns{display:flex;gap:8px;}
+  .c-btn{display:inline-block;padding:9px 16px;font-size:14px;font-weight:bold;text-decoration:none;border-radius:4px;}
+  .c-text{background:#2a6df4;color:#fff;}
+  .c-call{background:#1a56c4;color:#fff;}
+  .ico{width:18px;height:18px;vertical-align:-4px;margin-right:7px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;}
+  .c-btn .ico{width:16px;height:16px;vertical-align:-3px;margin-right:6px;}
+  h2.h2-stock{color:#0a7a3a;font-weight:800;border-bottom:2px solid #2ecc71;}
+  h2.h2-inc{color:#1a56c4;}
   .note{margin-top:24px;font-size:13px;color:var(--gray);border-top:1px solid var(--line);padding-top:14px;}
   .note p{margin-bottom:8px;}
 
@@ -90,6 +104,7 @@
     .u-right{text-align:left;}
   }
   @media print{
+    .c-btns{display:none}
     .badge-av,.badge-inc{animation:none;box-shadow:none}
     .page{padding:0;}
     footer{background:none;color:var(--ink);border-top:4px solid var(--red);padding:14px 0 0;}
@@ -120,18 +135,22 @@ const SHEET_LIVE = true;
     <div class="cycle">Factory allocations arrive every two weeks &mdash; the next batch is expected soon. Units marked <b style="color:#0a7a3a">AVAILABLE</b> can be claimed today with a deposit; units marked <b style="color:#b3000f">SOLD</b> are already spoken for.</div>
     </div>
   </header>
+  <div class="contact">
+    <div class="c-name">Josh Hicks<span>McGrath Toyota of Iowa City &middot; (319) 631-1461</span></div>
+    <div class="c-btns"><a class="c-btn c-text" href="sms:+13196311461"><svg class="ico" viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.4-4.8A8 8 0 1 1 21 12z"/></svg>Text Me</a><a class="c-btn c-call" href="tel:+13196311461"><svg class="ico" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Call Me</a></div>
+  </div>
 
   <div id="offline-msg" style="display:none;margin-top:40px;padding:26px 22px;background:#f6f6f6;border-left:4px solid #EB0A1E;">
     <p style="font-size:17px;font-weight:bold;">This availability sheet is temporarily offline.</p>
-    <p style="font-size:14px;color:#5a5a5a;margin-top:8px;">We&rsquo;re updating it against the latest factory allocation. For current 2027 Grand Highlander availability, call or text Josh directly at <a href="tel:3196311461" style="color:#1a1a1a;font-weight:bold;">319-631-1461</a>.</p>
+    <p style="font-size:14px;color:#5a5a5a;margin-top:8px;">We&rsquo;re updating it against the latest factory allocation. For current 2027 Grand Highlander availability, call or text Josh directly at <a href="sms:+13196311461" style="color:#1a1a1a;font-weight:bold;">(319) 631-1461</a>.</p>
   </div>
 
   <div id="sheet-content">
   <section>
-    <h2>In Stock &mdash; On the Lot</h2>
+    <h2 class="h2-stock"><svg class="ico" viewBox="0 0 24 24"><path d="M3 16v-3l2-5a2 2 0 0 1 2-1.3h10A2 2 0 0 1 19 8l2 5v3"/><path d="M2 16h20v2a1 1 0 0 1-1 1h-2a1 1 0 0 1-1-1v-1H6v1a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1z"/><path d="M5 12.5h14"/><circle cx="7" cy="14.5" r=".6"/><circle cx="17" cy="14.5" r=".6"/></svg>In Stock &mdash; On the Lot</h2>
     <div class="unit">
       <div class="u-main">
-        <div class="u-trim">Grand Highlander Platinum AWD <span class="badge badge-av">AVAILABLE</span></div>
+        <div class="u-trim">2027 Grand Highlander Platinum AWD <span class="badge badge-av">AVAILABLE</span></div>
         <div class="u-color"><span class="swatch sw-pearl"></span>Wind Chill Pearl &middot; Interior LB20</div>
         <div class="u-equip">Options: Premium Paint (PC) &middot; All-Weather Floor Liner Package (2T)</div>
       </div>
@@ -141,7 +160,7 @@ const SHEET_LIVE = true;
     </div>
     <div class="unit">
       <div class="u-main">
-        <div class="u-trim">Grand Highlander Platinum AWD <span class="badge badge-av">AVAILABLE</span></div>
+        <div class="u-trim">2027 Grand Highlander Platinum AWD <span class="badge badge-av">AVAILABLE</span></div>
         <div class="u-color"><span class="swatch sw-blueprint"></span>Blueprint &middot; Interior LB40</div>
         <div class="u-equip">Options: All-Weather Floor Liner Package (2T) &middot; Blackout Emblem Overlays And Nameplate Overlay (3C) &middot; Cross Bar Kit (3T) &middot; Toyota Multimedia Screen Protector (87) &middot; Body Side Moldings (BM) &middot; Door Edge Guards (D5) &middot; Illuminated Door Sills (G4)</div>
       </div>
@@ -152,10 +171,10 @@ const SHEET_LIVE = true;
   </section>
 
   <section>
-    <h2>Factory Allocated &mdash; Scheduled for Production</h2>
+    <h2 class="h2-inc"><svg class="ico" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/><path d="M8.5 15.5l2.2 2.2 4.8-4.8"/></svg>Factory Allocated &mdash; Scheduled for Production</h2>
     <div class="unit">
       <div class="u-main">
-        <div class="u-trim">Grand Highlander XLE AWD <span class="badge badge-inc">INCOMING &ndash; AVAILABLE</span></div>
+        <div class="u-trim">2027 Grand Highlander XLE AWD <span class="badge badge-inc">INCOMING &ndash; AVAILABLE</span></div>
         <div class="u-color"><span class="swatch sw-storm"></span>Storm Cloud &middot; Interior EA10</div>
         <div class="u-equip">Options: All-Weather Floor Liner Package (2T) &middot; Rear Hatch Cargo Lamps (43) &middot; Tow Hitch Receiver Package (DH) &middot; Illuminated Door Sills (G4)</div>
       </div>
@@ -165,7 +184,7 @@ const SHEET_LIVE = true;
     </div>
     <div class="unit">
       <div class="u-main">
-        <div class="u-trim">Grand Highlander Platinum AWD <span class="badge badge-inc">INCOMING &ndash; AVAILABLE</span></div>
+        <div class="u-trim">2027 Grand Highlander Platinum AWD <span class="badge badge-inc">INCOMING &ndash; AVAILABLE</span></div>
         <div class="u-color"><span class="swatch sw-black"></span>Midnight Black Metallic &middot; Interior LB10</div>
         <div class="u-equip">Options: All-Weather Floor Liner Package (2T)</div>
       </div>
@@ -175,7 +194,7 @@ const SHEET_LIVE = true;
     </div>
     <div class="unit">
       <div class="u-main">
-        <div class="u-trim">Grand Highlander Platinum AWD <span class="badge badge-inc">INCOMING &ndash; AVAILABLE</span></div>
+        <div class="u-trim">2027 Grand Highlander Platinum AWD <span class="badge badge-inc">INCOMING &ndash; AVAILABLE</span></div>
         <div class="u-color"><span class="swatch sw-blueprint"></span>Blueprint &middot; Interior LB20</div>
         <div class="u-equip">Options: All-Weather Floor Liner Package (2T) &middot; Mudguards (MF)</div>
       </div>
@@ -185,7 +204,7 @@ const SHEET_LIVE = true;
     </div>
     <div class="unit">
       <div class="u-main">
-        <div class="u-trim">Grand Highlander Limited AWD <span class="badge badge-inc">INCOMING &ndash; AVAILABLE</span></div>
+        <div class="u-trim">2027 Grand Highlander Limited AWD <span class="badge badge-inc">INCOMING &ndash; AVAILABLE</span></div>
         <div class="u-color"><span class="swatch sw-pearl"></span>Wind Chill Pearl &middot; Interior LC20</div>
         <div class="u-equip">Options: Premium Paint (PC) &middot; Panoramic View Monitor (SB) &middot; Panoramic Moonroof (SR) &middot; All-Weather Floor Liner Package (2T) &middot; Rear Hatch Cargo Lamps (43) &middot; Body Side Moldings (BM) &middot; Door Edge Guards (D5) &middot; Illuminated Door Sills (G4) &middot; Illuminated Cargo Sills (J6) &middot; Mudguards (MF) &middot; Logo Side Puddle Lamp (PL)</div>
       </div>
@@ -195,7 +214,7 @@ const SHEET_LIVE = true;
     </div>
     <div class="unit">
       <div class="u-main">
-        <div class="u-trim">Grand Highlander Platinum AWD <span class="badge badge-inc">INCOMING &ndash; AVAILABLE</span></div>
+        <div class="u-trim">2027 Grand Highlander Platinum AWD <span class="badge badge-inc">INCOMING &ndash; AVAILABLE</span></div>
         <div class="u-color"><span class="swatch sw-heavy"></span>Heavy Metal &middot; Interior LB20</div>
         <div class="u-equip">Options: Premium Paint (PC) &middot; All-Weather Floor Liner Package (2T) &middot; Mudguards (MF)</div>
       </div>
@@ -205,7 +224,7 @@ const SHEET_LIVE = true;
     </div>
     <div class="unit">
       <div class="u-main">
-        <div class="u-trim">Grand Highlander Platinum AWD <span class="badge badge-inc">INCOMING &ndash; AVAILABLE</span></div>
+        <div class="u-trim">2027 Grand Highlander Platinum AWD <span class="badge badge-inc">INCOMING &ndash; AVAILABLE</span></div>
         <div class="u-color"><span class="swatch sw-ruby"></span>Ruby Flare Pearl &middot; Interior LB40</div>
         <div class="u-equip">Options: Premium Paint (PC) &middot; All-Weather Floor Liner Package (2T) &middot; Mudguards (MF)</div>
       </div>
@@ -215,7 +234,7 @@ const SHEET_LIVE = true;
     </div>
     <div class="unit">
       <div class="u-main">
-        <div class="u-trim">Grand Highlander Hybrid MAX Platinum AWD <span class="badge badge-inc">INCOMING &ndash; AVAILABLE</span></div>
+        <div class="u-trim">2027 Grand Highlander Hybrid MAX Platinum AWD <span class="badge badge-inc">INCOMING &ndash; AVAILABLE</span></div>
         <div class="u-color"><span class="swatch sw-cement"></span>Cement &middot; Interior LA20</div>
         <div class="u-equip">Options: All-Weather Floor Liner Package (2T) &middot; Body Side Moldings (BM) &middot; Door Edge Guards (D5) &middot; Illuminated Door Sills (G4) &middot; Illuminated Cargo Sills (J6) &middot; Mudguards (MF) &middot; Logo Side Puddle Lamp (PL)</div>
       </div>
@@ -225,7 +244,7 @@ const SHEET_LIVE = true;
     </div>
     <div class="unit">
       <div class="u-main">
-        <div class="u-trim">Grand Highlander Hybrid MAX Platinum AWD <span class="badge badge-inc">INCOMING &ndash; AVAILABLE</span></div>
+        <div class="u-trim">2027 Grand Highlander Hybrid MAX Platinum AWD <span class="badge badge-inc">INCOMING &ndash; AVAILABLE</span></div>
         <div class="u-color"><span class="swatch sw-blueprint"></span>Blueprint &middot; Interior LA10</div>
         <div class="u-equip">Options: All-Weather Floor Liner Package (2T) &middot; Body Side Moldings (BM) &middot; Door Edge Guards (D5) &middot; Illuminated Door Sills (G4) &middot; Illuminated Cargo Sills (J6) &middot; Mudguards (MF) &middot; Logo Side Puddle Lamp (PL)</div>
       </div>
@@ -235,7 +254,7 @@ const SHEET_LIVE = true;
     </div>
     <div class="unit">
       <div class="u-main">
-        <div class="u-trim">Grand Highlander Hybrid MAX Platinum AWD <span class="badge badge-inc">INCOMING &ndash; AVAILABLE</span></div>
+        <div class="u-trim">2027 Grand Highlander Hybrid MAX Platinum AWD <span class="badge badge-inc">INCOMING &ndash; AVAILABLE</span></div>
         <div class="u-color"><span class="swatch sw-blueprint"></span>Blueprint &middot; Interior LA10</div>
         <div class="u-equip">Options: All-Weather Floor Liner Package (2T) &middot; Body Side Moldings (BM) &middot; Door Edge Guards (D5) &middot; Illuminated Door Sills (G4) &middot; Illuminated Cargo Sills (J6) &middot; Mudguards (MF) &middot; Logo Side Puddle Lamp (PL)</div>
       </div>
@@ -245,7 +264,7 @@ const SHEET_LIVE = true;
     </div>
     <div class="unit">
       <div class="u-main">
-        <div class="u-trim">Grand Highlander Hybrid MAX Platinum AWD <span class="badge badge-inc">INCOMING &ndash; AVAILABLE</span></div>
+        <div class="u-trim">2027 Grand Highlander Hybrid MAX Platinum AWD <span class="badge badge-inc">INCOMING &ndash; AVAILABLE</span></div>
         <div class="u-color"><span class="swatch sw-ruby"></span>Ruby Flare Pearl &middot; Interior LA20</div>
         <div class="u-equip">Options: Premium Paint (PC) &middot; All-Weather Floor Liner Package (2T) &middot; Body Side Moldings (BM) &middot; Door Edge Guards (D5) &middot; Illuminated Door Sills (G4) &middot; Illuminated Cargo Sills (J6) &middot; Mudguards (MF) &middot; Logo Side Puddle Lamp (PL)</div>
       </div>
@@ -255,7 +274,7 @@ const SHEET_LIVE = true;
     </div>
     <div class="unit">
       <div class="u-main">
-        <div class="u-trim">Grand Highlander Hybrid MAX Platinum AWD <span class="badge badge-inc">INCOMING &ndash; AVAILABLE</span></div>
+        <div class="u-trim">2027 Grand Highlander Hybrid MAX Platinum AWD <span class="badge badge-inc">INCOMING &ndash; AVAILABLE</span></div>
         <div class="u-color"><span class="swatch sw-ruby"></span>Ruby Flare Pearl &middot; Interior LA20</div>
         <div class="u-equip">Options: Premium Paint (PC) &middot; All-Weather Floor Liner Package (2T) &middot; Body Side Moldings (BM) &middot; Door Edge Guards (D5) &middot; Illuminated Door Sills (G4) &middot; Illuminated Cargo Sills (J6) &middot; Mudguards (MF) &middot; Logo Side Puddle Lamp (PL)</div>
       </div>
@@ -266,12 +285,12 @@ const SHEET_LIVE = true;
   </section>
 
   <section class="soldwall">
-    <h2 class="h2-sold">Sold &mdash; Spoken For, Shown for Reference</h2>
+    <h2 class="h2-sold"><svg class="ico" viewBox="0 0 24 24"><path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8z"/><circle cx="7.5" cy="7.5" r="1.3"/></svg>Sold &mdash; Spoken For, Shown for Reference</h2>
     <p class="soldnote">These 2027 Grand Highlanders were on our allocation and are already claimed. They show what has been moving through the store &mdash; if one of these is your spec, we can match you against the next allocation.</p>
     <h3 class="soldgrp">Grand Highlander Hybrid XLE &middot; 2 sold</h3>
     <div class="unit sold">
       <div class="u-main">
-        <div class="u-trim">Grand Highlander Hybrid XLE AWD <span class="badge badge-sold">SOLD</span></div>
+        <div class="u-trim">2027 Grand Highlander Hybrid XLE AWD <span class="badge badge-sold">SOLD</span></div>
         <div class="u-color"><span class="swatch sw-storm"></span>Storm Cloud &middot; Interior EA10</div>
         <div class="u-equip">Options: Bench Seat (BS) &middot; Panoramic Moonroof (SR) &middot; All-Weather Floor Liner Package (2T)</div>
       </div>
@@ -281,7 +300,7 @@ const SHEET_LIVE = true;
     </div>
     <div class="unit sold">
       <div class="u-main">
-        <div class="u-trim">Grand Highlander Hybrid XLE AWD <span class="badge badge-sold">SOLD</span></div>
+        <div class="u-trim">2027 Grand Highlander Hybrid XLE AWD <span class="badge badge-sold">SOLD</span></div>
         <div class="u-color"><span class="swatch sw-pearl"></span>Wind Chill Pearl &middot; Interior EA10</div>
         <div class="u-equip">Options: Premium Paint (PC) &middot; All-Weather Floor Liner Package (2T) &middot; Rear Hatch Cargo Lamps (43) &middot; Body Side Moldings (BM) &middot; Door Edge Guards (D5) &middot; Illuminated Door Sills (G4) &middot; Illuminated Cargo Sills (J6) &middot; Mudguards (MF) &middot; Logo Side Puddle Lamp (PL)</div>
       </div>
@@ -292,7 +311,7 @@ const SHEET_LIVE = true;
     <h3 class="soldgrp">Grand Highlander Hybrid Limited &middot; 4 sold</h3>
     <div class="unit sold">
       <div class="u-main">
-        <div class="u-trim">Grand Highlander Hybrid Limited AWD <span class="badge badge-sold">SOLD</span></div>
+        <div class="u-trim">2027 Grand Highlander Hybrid Limited AWD <span class="badge badge-sold">SOLD</span></div>
         <div class="u-color"><span class="swatch sw-storm"></span>Storm Cloud &middot; Interior LC20</div>
         <div class="u-equip">Options: Panoramic View Monitor (SB) &middot; All-Weather Floor Liner Package (2T) &middot; Rear Hatch Cargo Lamps (43) &middot; Body Side Moldings (BM) &middot; Door Edge Guards (D5) &middot; Illuminated Door Sills (G4) &middot; Illuminated Cargo Sills (J6) &middot; Mudguards (MF) &middot; Logo Side Puddle Lamp (PL)</div>
       </div>
@@ -302,7 +321,7 @@ const SHEET_LIVE = true;
     </div>
     <div class="unit sold">
       <div class="u-main">
-        <div class="u-trim">Grand Highlander Hybrid Limited AWD <span class="badge badge-sold">SOLD</span></div>
+        <div class="u-trim">2027 Grand Highlander Hybrid Limited AWD <span class="badge badge-sold">SOLD</span></div>
         <div class="u-color"><span class="swatch sw-storm"></span>Storm Cloud &middot; Interior LC20</div>
         <div class="u-equip">Options: Panoramic View Monitor (SB) &middot; All-Weather Floor Liner Package (2T) &middot; Rear Hatch Cargo Lamps (43) &middot; Body Side Moldings (BM) &middot; Door Edge Guards (D5) &middot; Illuminated Door Sills (G4) &middot; Illuminated Cargo Sills (J6) &middot; Mudguards (MF) &middot; Logo Side Puddle Lamp (PL)</div>
       </div>
@@ -312,7 +331,7 @@ const SHEET_LIVE = true;
     </div>
     <div class="unit sold">
       <div class="u-main">
-        <div class="u-trim">Grand Highlander Hybrid Limited AWD <span class="badge badge-sold">SOLD</span></div>
+        <div class="u-trim">2027 Grand Highlander Hybrid Limited AWD <span class="badge badge-sold">SOLD</span></div>
         <div class="u-color"><span class="swatch sw-ruby"></span>Ruby Flare Pearl &middot; Interior LC10</div>
         <div class="u-equip">Options: Premium Paint (PC) &middot; Panoramic View Monitor (SB) &middot; All-Weather Floor Liner Package (2T) &middot; Rear Hatch Cargo Lamps (43) &middot; Body Side Moldings (BM) &middot; Door Edge Guards (D5) &middot; Illuminated Door Sills (G4) &middot; Illuminated Cargo Sills (J6) &middot; Mudguards (MF) &middot; Logo Side Puddle Lamp (PL)</div>
       </div>
@@ -322,7 +341,7 @@ const SHEET_LIVE = true;
     </div>
     <div class="unit sold">
       <div class="u-main">
-        <div class="u-trim">Grand Highlander Hybrid Limited AWD <span class="badge badge-sold">SOLD</span></div>
+        <div class="u-trim">2027 Grand Highlander Hybrid Limited AWD <span class="badge badge-sold">SOLD</span></div>
         <div class="u-color"><span class="swatch sw-heavy"></span>Heavy Metal &middot; Interior LC20</div>
         <div class="u-equip">Options: Bench Seat (BS) &middot; Premium Paint (PC) &middot; Panoramic View Monitor (SB) &middot; Panoramic Moonroof (SR) &middot; All-Weather Floor Liner Package (2T) &middot; Rear Hatch Cargo Lamps (43) &middot; Additional Accessory (AM) &middot; Body Side Moldings (BM) &middot; Door Edge Guards (D5) &middot; 20-in. Black Satin Wheels (FL) &middot; Illuminated Cargo Sills (J6) &middot; Mudguards (MF) &middot; Logo Side Puddle Lamp (PL)</div>
       </div>
@@ -333,7 +352,7 @@ const SHEET_LIVE = true;
     <h3 class="soldgrp">Grand Highlander Platinum &middot; 1 sold</h3>
     <div class="unit sold">
       <div class="u-main">
-        <div class="u-trim">Grand Highlander Platinum AWD <span class="badge badge-sold">SOLD</span></div>
+        <div class="u-trim">2027 Grand Highlander Platinum AWD <span class="badge badge-sold">SOLD</span></div>
         <div class="u-color"><span class="swatch sw-pearl"></span>Wind Chill Pearl &middot; Interior LB40</div>
         <div class="u-equip">Options: Premium Paint (PC) &middot; All-Weather Floor Liner Package (2T) &middot; Tow Hitch Receiver Package (DH) &middot; Mudguards (MF) &middot; Logo Side Puddle Lamp (PL)</div>
       </div>
@@ -352,7 +371,7 @@ const SHEET_LIVE = true;
   <footer>
     <div class="f-name">Josh Hicks &middot; Sales Consultant</div>
     <div class="f-line">McGrath Toyota of Iowa City &middot; 1445 Highway 1 West, Iowa City, IA 52246</div>
-    <div class="f-line">Call or text <a href="tel:3196311461">319-631-1461</a></div>
+    <div class="f-line"><a href="sms:+13196311461">Text</a> or <a href="tel:+13196311461">call</a> (319) 631-1461</div>
   </footer>
 
 </div>
