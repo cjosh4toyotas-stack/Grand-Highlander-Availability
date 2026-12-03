@@ -1,1 +1,1 @@
-# 2026 Grand Highlander Availability — McGrath Toyota of Iowa City
+# 2027 Grand Highlander Availability — McGrath Toyota of Iowa City
