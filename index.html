@@ -46,13 +46,15 @@
   .badge{display:inline-block;font-size:10px;font-weight:bold;letter-spacing:1.5px;padding:3px 9px;border-radius:999px;vertical-align:2px;margin-left:8px;}
   .badge-av{background:#e6f8ee;color:#0a7a3a;border:1px solid #2ecc71;box-shadow:0 0 8px rgba(46,204,113,.6);animation:glow 1.8s ease-in-out infinite;}
   @keyframes glow{0%,100%{box-shadow:0 0 4px rgba(46,204,113,.35)}50%{box-shadow:0 0 12px rgba(46,204,113,.9)}}
+  .badge-inc{background:#e8f0fe;color:#1a56c4;border:1px solid #2a6df4;box-shadow:0 0 8px rgba(42,109,244,.6);animation:glowb 1.8s ease-in-out infinite;}
+  @keyframes glowb{0%,100%{box-shadow:0 0 4px rgba(42,109,244,.35)}50%{box-shadow:0 0 12px rgba(42,109,244,.9)}}
   .badge-sold{background:#fdecee;color:#b3000f;border:1px solid var(--red);}
   .unit.sold{opacity:.6;}
   .unit.sold .u-trim{color:#3a3a3a;}
   .h2-sold{color:var(--red);}
   .soldnote{font-size:13px;color:var(--gray);margin:10px 0 4px;}
   .soldgrp{font-size:13px;font-weight:bold;color:var(--ink);margin-top:16px;padding-bottom:4px;border-bottom:1px solid var(--line);}
-  @media(prefers-reduced-motion:reduce){.badge-av{animation:none}}
+  @media(prefers-reduced-motion:reduce){.badge-av,.badge-inc{animation:none}}
   .u-color{font-size:14px;color:var(--ink);margin-top:2px;}
   .u-timeline{font-size:12px;color:#1a1a1a;margin-top:4px;font-weight:bold;}
   .u-timeline span{color:#EB0A1E;}
@@ -88,7 +90,7 @@
     .u-right{text-align:left;}
   }
   @media print{
-    .badge-av{animation:none;box-shadow:none}
+    .badge-av,.badge-inc{animation:none;box-shadow:none}
     .page{padding:0;}
     footer{background:none;color:var(--ink);border-top:4px solid var(--red);padding:14px 0 0;}
     .f-line{color:var(--ink);}
@@ -153,7 +155,7 @@ const SHEET_LIVE = true;
     <h2>Factory Allocated &mdash; Scheduled for Production</h2>
     <div class="unit">
       <div class="u-main">
-        <div class="u-trim">Grand Highlander XLE AWD <span class="badge badge-av">AVAILABLE</span></div>
+        <div class="u-trim">Grand Highlander XLE AWD <span class="badge badge-inc">INCOMING &ndash; AVAILABLE</span></div>
         <div class="u-color"><span class="swatch sw-storm"></span>Storm Cloud &middot; Interior EA10</div>
         <div class="u-equip">Options: All-Weather Floor Liner Package (2T) &middot; Rear Hatch Cargo Lamps (43) &middot; Tow Hitch Receiver Package (DH) &middot; Illuminated Door Sills (G4)</div>
       </div>
@@ -163,7 +165,7 @@ const SHEET_LIVE = true;
     </div>
     <div class="unit">
       <div class="u-main">
-        <div class="u-trim">Grand Highlander Platinum AWD <span class="badge badge-av">AVAILABLE</span></div>
+        <div class="u-trim">Grand Highlander Platinum AWD <span class="badge badge-inc">INCOMING &ndash; AVAILABLE</span></div>
         <div class="u-color"><span class="swatch sw-black"></span>Midnight Black Metallic &middot; Interior LB10</div>
         <div class="u-equip">Options: All-Weather Floor Liner Package (2T)</div>
       </div>
@@ -173,7 +175,7 @@ const SHEET_LIVE = true;
     </div>
     <div class="unit">
       <div class="u-main">
-        <div class="u-trim">Grand Highlander Platinum AWD <span class="badge badge-av">AVAILABLE</span></div>
+        <div class="u-trim">Grand Highlander Platinum AWD <span class="badge badge-inc">INCOMING &ndash; AVAILABLE</span></div>
         <div class="u-color"><span class="swatch sw-blueprint"></span>Blueprint &middot; Interior LB20</div>
         <div class="u-equip">Options: All-Weather Floor Liner Package (2T) &middot; Mudguards (MF)</div>
       </div>
@@ -183,7 +185,7 @@ const SHEET_LIVE = true;
     </div>
     <div class="unit">
       <div class="u-main">
-        <div class="u-trim">Grand Highlander Limited AWD <span class="badge badge-av">AVAILABLE</span></div>
+        <div class="u-trim">Grand Highlander Limited AWD <span class="badge badge-inc">INCOMING &ndash; AVAILABLE</span></div>
         <div class="u-color"><span class="swatch sw-pearl"></span>Wind Chill Pearl &middot; Interior LC20</div>
         <div class="u-equip">Options: Premium Paint (PC) &middot; Panoramic View Monitor (SB) &middot; Panoramic Moonroof (SR) &middot; All-Weather Floor Liner Package (2T) &middot; Rear Hatch Cargo Lamps (43) &middot; Body Side Moldings (BM) &middot; Door Edge Guards (D5) &middot; Illuminated Door Sills (G4) &middot; Illuminated Cargo Sills (J6) &middot; Mudguards (MF) &middot; Logo Side Puddle Lamp (PL)</div>
       </div>
@@ -193,7 +195,7 @@ const SHEET_LIVE = true;
     </div>
     <div class="unit">
       <div class="u-main">
-        <div class="u-trim">Grand Highlander Platinum AWD <span class="badge badge-av">AVAILABLE</span></div>
+        <div class="u-trim">Grand Highlander Platinum AWD <span class="badge badge-inc">INCOMING &ndash; AVAILABLE</span></div>
         <div class="u-color"><span class="swatch sw-heavy"></span>Heavy Metal &middot; Interior LB20</div>
         <div class="u-equip">Options: Premium Paint (PC) &middot; All-Weather Floor Liner Package (2T) &middot; Mudguards (MF)</div>
       </div>
@@ -203,7 +205,7 @@ const SHEET_LIVE = true;
     </div>
     <div class="unit">
       <div class="u-main">
-        <div class="u-trim">Grand Highlander Platinum AWD <span class="badge badge-av">AVAILABLE</span></div>
+        <div class="u-trim">Grand Highlander Platinum AWD <span class="badge badge-inc">INCOMING &ndash; AVAILABLE</span></div>
         <div class="u-color"><span class="swatch sw-ruby"></span>Ruby Flare Pearl &middot; Interior LB40</div>
         <div class="u-equip">Options: Premium Paint (PC) &middot; All-Weather Floor Liner Package (2T) &middot; Mudguards (MF)</div>
       </div>
@@ -213,7 +215,7 @@ const SHEET_LIVE = true;
     </div>
     <div class="unit">
       <div class="u-main">
-        <div class="u-trim">Grand Highlander Hybrid MAX Platinum AWD <span class="badge badge-av">AVAILABLE</span></div>
+        <div class="u-trim">Grand Highlander Hybrid MAX Platinum AWD <span class="badge badge-inc">INCOMING &ndash; AVAILABLE</span></div>
         <div class="u-color"><span class="swatch sw-cement"></span>Cement &middot; Interior LA20</div>
         <div class="u-equip">Options: All-Weather Floor Liner Package (2T) &middot; Body Side Moldings (BM) &middot; Door Edge Guards (D5) &middot; Illuminated Door Sills (G4) &middot; Illuminated Cargo Sills (J6) &middot; Mudguards (MF) &middot; Logo Side Puddle Lamp (PL)</div>
       </div>
@@ -223,7 +225,7 @@ const SHEET_LIVE = true;
     </div>
     <div class="unit">
       <div class="u-main">
-        <div class="u-trim">Grand Highlander Hybrid MAX Platinum AWD <span class="badge badge-av">AVAILABLE</span></div>
+        <div class="u-trim">Grand Highlander Hybrid MAX Platinum AWD <span class="badge badge-inc">INCOMING &ndash; AVAILABLE</span></div>
         <div class="u-color"><span class="swatch sw-blueprint"></span>Blueprint &middot; Interior LA10</div>
         <div class="u-equip">Options: All-Weather Floor Liner Package (2T) &middot; Body Side Moldings (BM) &middot; Door Edge Guards (D5) &middot; Illuminated Door Sills (G4) &middot; Illuminated Cargo Sills (J6) &middot; Mudguards (MF) &middot; Logo Side Puddle Lamp (PL)</div>
       </div>
@@ -233,7 +235,7 @@ const SHEET_LIVE = true;
     </div>
     <div class="unit">
       <div class="u-main">
-        <div class="u-trim">Grand Highlander Hybrid MAX Platinum AWD <span class="badge badge-av">AVAILABLE</span></div>
+        <div class="u-trim">Grand Highlander Hybrid MAX Platinum AWD <span class="badge badge-inc">INCOMING &ndash; AVAILABLE</span></div>
         <div class="u-color"><span class="swatch sw-blueprint"></span>Blueprint &middot; Interior LA10</div>
         <div class="u-equip">Options: All-Weather Floor Liner Package (2T) &middot; Body Side Moldings (BM) &middot; Door Edge Guards (D5) &middot; Illuminated Door Sills (G4) &middot; Illuminated Cargo Sills (J6) &middot; Mudguards (MF) &middot; Logo Side Puddle Lamp (PL)</div>
       </div>
@@ -243,7 +245,7 @@ const SHEET_LIVE = true;
     </div>
     <div class="unit">
       <div class="u-main">
-        <div class="u-trim">Grand Highlander Hybrid MAX Platinum AWD <span class="badge badge-av">AVAILABLE</span></div>
+        <div class="u-trim">Grand Highlander Hybrid MAX Platinum AWD <span class="badge badge-inc">INCOMING &ndash; AVAILABLE</span></div>
         <div class="u-color"><span class="swatch sw-ruby"></span>Ruby Flare Pearl &middot; Interior LA20</div>
         <div class="u-equip">Options: Premium Paint (PC) &middot; All-Weather Floor Liner Package (2T) &middot; Body Side Moldings (BM) &middot; Door Edge Guards (D5) &middot; Illuminated Door Sills (G4) &middot; Illuminated Cargo Sills (J6) &middot; Mudguards (MF) &middot; Logo Side Puddle Lamp (PL)</div>
       </div>
@@ -253,7 +255,7 @@ const SHEET_LIVE = true;
     </div>
     <div class="unit">
       <div class="u-main">
-        <div class="u-trim">Grand Highlander Hybrid MAX Platinum AWD <span class="badge badge-av">AVAILABLE</span></div>
+        <div class="u-trim">Grand Highlander Hybrid MAX Platinum AWD <span class="badge badge-inc">INCOMING &ndash; AVAILABLE</span></div>
         <div class="u-color"><span class="swatch sw-ruby"></span>Ruby Flare Pearl &middot; Interior LA20</div>
         <div class="u-equip">Options: Premium Paint (PC) &middot; All-Weather Floor Liner Package (2T) &middot; Body Side Moldings (BM) &middot; Door Edge Guards (D5) &middot; Illuminated Door Sills (G4) &middot; Illuminated Cargo Sills (J6) &middot; Mudguards (MF) &middot; Logo Side Puddle Lamp (PL)</div>
       </div>
